@@ -196,6 +196,8 @@ def news_card(p):
 
 def build_news(emit):
     posts = json.loads(NEWS_DATA.read_text())
+    # Scheduled articles are released by the publishing task, never by a local clock.
+    posts = [p for p in posts if p.get("status") != "scheduled"]
     posts.sort(key=lambda post: post["iso"], reverse=True)
 
     # Individual post pages, in blog-post format, with older/newer navigation.

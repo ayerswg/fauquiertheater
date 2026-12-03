@@ -281,6 +281,13 @@ p, ul, ol { margin: 0 0 1em; }
   }
 }
 
+/* Keep the holiday poster complete and readable at every screen size. */
+.hero-christmas { background: #073d22; }
+.hero-christmas .hero-banner { max-width: 680px; }
+.hero-christmas .hero-img { -webkit-mask-image: none; mask-image: none; }
+.hero-christmas .hero-banner a { display: block; }
+.hero-christmas .hero-eyebrow { color: #fff; }
+
 .page-hero {
   background: linear-gradient(160deg, var(--navy-dark), var(--navy-deep));
   color: #fff;
