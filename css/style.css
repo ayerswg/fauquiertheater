@@ -1,16 +1,19 @@
 /* ==========================================================================
    Fauquier Community Theatre — fauquiertheater.org
-   Design system: brand navy + star red/green accents drawn from the FCT logo
+   Design system: gold branding, hunter green headers, and navy and red accents
    ========================================================================== */
 
 :root {
   --navy: #1b3a7a;
   --navy-dark: #12295a;
   --navy-deep: #0d1f45;
+  --hunter-green: #163b2c;
+  --hunter-green-deep: #0d281e;
+  --hunter-green-light: #d2e5d8;
   --red: #d92b34;
   --red-dark: #b31e27;
-  --green: #3aa63f;
   --gold: #f2b632;
+  --gold-dark: #805900;
   --ink: #22304a;
   --ink-soft: #4a5875;
   --paper: #ffffff;
@@ -132,10 +135,15 @@ p, ul, ol { margin: 0 0 1em; }
   text-decoration: none;
   padding: 0.5rem 0;
 }
-.brand img { width: 48px; height: 48px; border-radius: 50%; }
+.brand img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  filter: grayscale(1) sepia(1) saturate(3) hue-rotate(8deg);
+}
 .brand-name {
   font-family: var(--font-display);
-  color: var(--navy-dark);
+  color: var(--gold-dark);
   font-weight: 700;
   font-size: 1.15rem;
   line-height: 1.15;
@@ -147,7 +155,7 @@ p, ul, ol { margin: 0 0 1em; }
   font-size: 0.68rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--green);
+  color: inherit;
 }
 
 .nav-toggle {
@@ -241,7 +249,7 @@ p, ul, ol { margin: 0 0 1em; }
   background:
     radial-gradient(1200px 500px at 80% -10%, rgba(58, 166, 63, 0.22), transparent 60%),
     radial-gradient(900px 500px at 10% 110%, rgba(217, 43, 52, 0.24), transparent 55%),
-    linear-gradient(160deg, var(--navy-dark), var(--navy-deep));
+    linear-gradient(160deg, var(--hunter-green), var(--hunter-green-deep));
   color: #fff;
   padding: 0 0 3.25rem;
   text-align: center;
@@ -249,7 +257,7 @@ p, ul, ol { margin: 0 0 1em; }
 }
 
 /* Building photo: the full image is always shown (capped by width so it scales
-   gracefully). Its left/right edges — edited in the source — fade into the navy
+   gracefully). Its left/right edges — edited in the source — fade into the hero background
    via a single horizontal mask gradient. */
 .hero-banner {
   margin: 0 auto;
@@ -283,12 +291,14 @@ p, ul, ol { margin: 0 0 1em; }
 
 
 .page-hero {
-  background: linear-gradient(160deg, var(--navy-dark), var(--navy-deep));
+  background: linear-gradient(160deg, var(--hunter-green), var(--hunter-green-deep));
   color: #fff;
   padding: 2.75rem 0;
 }
 .page-hero h1 { color: #fff; margin: 0; }
-.page-hero p { color: #c9d3ea; margin: 0.5rem 0 0; max-width: 62ch; }
+.page-hero p { color: var(--hunter-green-light); margin: 0.5rem 0 0; max-width: 62ch; }
+.page-hero p a:not(.btn) { color: inherit; }
+.page-hero p a:not(.btn):hover { color: #fff; }
 
 /* --------------------------------------------------------------------------
    Buttons
@@ -312,7 +322,7 @@ p, ul, ol { margin: 0 0 1em; }
 .btn-outline { border-color: currentColor; color: var(--navy-dark); background: transparent; }
 .btn-outline:hover { background: var(--navy-dark); color: #fff; border-color: var(--navy-dark); }
 .hero .btn-outline, .page-hero .btn-outline { color: #fff; }
-.hero .btn-outline:hover, .page-hero .btn-outline:hover { background: #fff; color: var(--navy-dark); border-color: #fff; }
+.hero .btn-outline:hover, .page-hero .btn-outline:hover { background: #fff; color: var(--hunter-green-deep); border-color: #fff; }
 
 /* --------------------------------------------------------------------------
    Cards & grids
