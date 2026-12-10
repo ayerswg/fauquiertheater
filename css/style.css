@@ -139,8 +139,8 @@ p, ul, ol { margin: 0 0 1em; }
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  /* Bring the artwork’s white background back to white after tinting. */
-  filter: grayscale(1) sepia(1) saturate(3) hue-rotate(8deg) brightness(1.3);
+  /* Keep near-white pixels white while coloring the darker star facets gold. */
+  filter: grayscale(1) contrast(1.35) sepia(1) saturate(2) hue-rotate(8deg) brightness(1.35) contrast(1.25);
 }
 .brand-name {
   font-family: var(--font-display);
