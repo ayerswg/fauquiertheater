@@ -49,7 +49,7 @@ HEAD = """<!DOCTYPE html>
 <meta name="description" content="{description}">
 <meta name="generator" content="Fauquier Community Theatre static site">
 {canonical}<link rel="icon" type="image/png" href="/favicon.png">
-<link rel="stylesheet" href="/css/style.css?v=hunter-green-logo">
+<link rel="stylesheet" href="/css/style.css?v=original-red-star">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
